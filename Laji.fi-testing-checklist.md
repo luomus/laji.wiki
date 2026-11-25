@@ -1,0 +1,20 @@
+- [ ] Navbar
+  - [ ] Login
+    - [ ] Press login button, log in, and see your name in navbar
+    - [ ] Select "My Notebook" and check that your Vihko observations are shown on the sidebar (if any)
+    - [ ] Press your name and then logout button, then go to "My Notebook" and check that your Vihko observations are hidden
+  - [ ] Language
+    - [ ] Click FI / SV / EN and check that the page content is translated accordingly
+  - [ ] Notifications
+    - [ ] Press your name and see a list of notifications (if any)
+    - [ ] Select a notification and check that it opens the related page
+  - [ ] Navigation
+    - [ ] Check that all links open the correct page from navbar
+  - [ ] Autocomplete search
+    - [ ] Open "Species" -> "Species search"
+    - [ ] Type query (example: "sini") and see a list of results ("sinitiainen", "sinisorsa", "sinirinta"..)
+    - [ ] Check that the results have vernacular name, scientific name, taxon rank, taxon group icon and flag
+    - [ ] Test "To species card" link
+    - [ ] Test "Browse taxonomy" link
+    - [ ] Check that observation count is shown and test "Browse & Search" link
+    - [ ] Select another result instead of the top result and see if its details are shown
