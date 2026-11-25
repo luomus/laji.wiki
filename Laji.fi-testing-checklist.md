@@ -10,11 +10,34 @@
     - [ ] Select a notification and check that it opens the related page
   - [ ] Navigation
     - [ ] Check that all links open the correct page from navbar
+- [ ] Home
+  - [ ] Statistics
+    - [ ] Check that observation, species and collection counts are shown
   - [ ] Autocomplete search
-    - [ ] Open "Species" -> "Species search"
     - [ ] Type query (example: "sini") and see a list of results ("sinitiainen", "sinisorsa", "sinirinta"..)
     - [ ] Check that the results have vernacular name, scientific name, taxon rank, taxon group icon and flag
     - [ ] Test "To species card" link
     - [ ] Test "Browse taxonomy" link
     - [ ] Check that observation count is shown and test "Browse & Search" link
     - [ ] Select another result instead of the top result and see if its details are shown
+  - [ ] Navigation thumbnails
+    - [ ] Test that all navigation thumbnails link to correct pages
+    - [ ] Test that the dashboard thumbnail shows observation count of the week
+  - [ ] News
+    - [ ] Check that the news list is shown
+    - [ ] Test that clicking a list item opens the correct news article
+    - [ ] Test previous and next -buttons
+    - [ ] Test Facebook, X and Mastodon links
+  - [ ] Idenfity observations
+    - [ ] Check that a list of observation images is shown and clicking an image opens it to viewer
+    - [ ] Test "Help identify observations" button
+    - [ ] Check the observation map from today and yesterday and test the link below it
+  - [ ] Application links
+    - [ ] Test links to iNaturalist and Pinkka
+  - [ ] Publications
+    - [ ] Check that the help icon opens an instruction modal
+    - [ ] Check that clicking a publication name opens the correct publication link
+    - [ ] Test "See all publications"
+  - [ ] Footer
+    - [ ] Test all footer links
+    - [ ] Test all partner logo links
