@@ -67,4 +67,36 @@
     - [ ] Taxonomy
     - [ ] Occurrence
     - [ ] Specimen
-    
+- [ ] Observation search
+    - [ ] Observations
+      - [ ] Test at least 5 different filters
+      - [ ] Test the informal groups filter (tree selection modal)
+      - [ ] After a query, reload the page and confirm that the filters persist
+      - [ ] Test sorting by column
+      - [ ] Test editing columns
+      - [ ] Check that file download works: .tsv, .ods, .xlsx, .gpkg (opens with QGIS)
+    - [ ] Map
+      - [ ] Make a query and test if map's result circles split when zooming in and merge when zooming out
+      - [ ] Reload and check that the filters persist
+      - [ ] Click a result circle and check that results are listed below the map
+      - [ ] Click a result on the list to open it to viewer
+      - [ ] Test map layers
+      - [ ] Test locate yourself -button
+      - [ ] Test the printer button and download the map view as .pdf
+    - [ ] Images
+    - [ ] Species
+      - [ ] Sort by count and individual count
+    - [ ] Statistics (tab)
+      - [ ] Test statistics with observation count and individual count
+      - [ ] Test "Observation per taxons" chart "Class" dropdown
+    - [ ] Annotations
+      - [ ] Click an observation to open it in viewer
+      - [ ] Make a non-expert annotation (comment) and check that it gets saved to the observation
+      - [ ] Make an expert annotation and check that it gets saved to the observation
+    - [ ] Own observations
+      - [ ] Selecting "Own observations" -> "As observer" filter enables Own observations -tab
+      - [ ] Test sorting by a column
+    - [ ] Statistics (mode)
+      - [ ] Clicking "Statistics" button (not tab) from top right opens the statistics mode
+      - [ ] Compare the statistics mode map to the map tab
+      - [ ] Test aggregating results by adding columns to the statistics mode table
