@@ -100,3 +100,25 @@
       - [ ] Clicking "Statistics" button (not tab) from top right opens the statistics mode
       - [ ] Compare the statistics mode map to the map tab
       - [ ] Test aggregating results by adding columns to the statistics mode table
+- [ ] Save observations
+  - [ ] Check links
+- [ ] Projects (forms)
+  - [ ] Trip form (JX.519)
+    - [ ] Create a document
+    - [ ] Edit the document
+  - [ ] Mobile form (/ilmoita)
+    - [ ] Login to laji.fi on a mobile phone browser and create a document
+    - [ ] Edit the document
+  - [ ] Open form (MHL.
+  - [ ] Fungi atlas (JX.652)
+    - [ ] Create a document
+    - [ ] Edit a document
+    - [ ] Import an excel document
+  - [ ] NAFI (MHL.6)
+    - [ ] Create a document
+    - [ ] Edit a document
+    - [ ] Open the document in "My submissions" page and press "Create prefilled form", then go to NAFI templates tab and use it
+    - [ ] Test the result service
+  - [ ] Viekas / Invasive species form (MHL.53)
+    - [ ] Create a document
+    - [ ] Edit a document
