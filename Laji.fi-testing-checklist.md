@@ -107,9 +107,12 @@
     - [ ] Create a document
     - [ ] Edit the document
   - [ ] Mobile form (/ilmoita)
-    - [ ] Login to laji.fi on a mobile phone browser and create a document
+    - [ ] Log in to laji.fi on a mobile phone browser and create a document
     - [ ] Edit the document
-  - [ ] Open form (MHL.
+  - [ ] Open form (MHL.1222)
+    - [ ] Log in and create a document
+    - [ ] Log out, create a document, enter the same email as your account and see the notification asking to log in
+    - [ ] Log out, create a document, enter random email and check the document from observation search
   - [ ] Fungi atlas (JX.652)
     - [ ] Create a document
     - [ ] Edit a document
@@ -122,3 +125,62 @@
   - [ ] Viekas / Invasive species form (MHL.53)
     - [ ] Create a document
     - [ ] Edit a document
+  - [ ] Porpoise form (/pyoriaiset)
+    - [ ] Log in and create a document
+    - [ ] Log out, create a document, enter the same email as your account and see the notification asking to log in
+    - [ ] Log out, create a document, enter random email and check the document from observation search
+  - [ ] Bird atlas (MHL.117)
+    - [ ] Check that the form alerts if trying to save with a geometry that crosses multiple atlas squares
+    - [ ] Test "Add from species list" button", separate species names with comma, for example type: "laulujousten,uivelo"
+    - [ ] Create a document
+  - [ ] Line transect forms
+    - [ ] Line transect (MHL.1162)
+      - [ ] /places
+        - [ ] Test filtering places by route property or name
+        - [ ] Reserve a place
+      - [ ] /form
+        - [ ] Add a line geometry with 2 lines to map
+        - [ ] Fill the biotope field of the first biotope, example values: "K3K20", "HHA5"
+        - [ ] Add time
+        - [ ] Add observation to the first biotope, example values: "TTX", "RRvp"
+        - [ ] Then use scissor tool on map to split the biotope on the second point and press "Next" on the biotope form
+        - [ ] Repeat steps 2-4 to add a second biotope
+        - [ ] Save the document despite the alert for having to add 10 biotopes
+    - [ ] Non-regular route (MHL.27)
+      - [ ] Test places list
+      - [ ] Create a document (follow line transect /form steps above)
+    - [ ] Survey census (MHL.28)
+      - [ ] Test places list
+      - [ ] Create a document (follow line transect /form steps above)
+    - [ ] Test the result service
+  - [ ] Winter bird census (MHL.3)
+    - [ ] Create a document
+    - [ ] Test the result service
+  - [ ] Waterbird census
+    - [ ] Pair count (MHL.65)
+      - [ ] Test places list and places map (note: some test places have wrong geometry)
+      - [ ] Add observations (example values: "2k", "n") and create a document
+    - [ ] Brood count (MHL.66)
+      - [ ] Create a document
+    - [ ] Test the result service
+  - [ ] Bird point count (MHL.75)
+    - [ ] Create a document, ignore the warning for not reporting observations from all points
+    - [ ] Test the result service
+  - [ ] Archipelago bird census (MHL.1166)
+    - [ ] Create a field observation document (MHL.1166)
+    - [ ] Result service
+      - [ ] Filter your own observations from the named place you used and check the table results
+      - [ ] Test the map results (everyone's observations)
+    - [ ] Create a summary document (MHL.1167) based on the result service own observations table
+  - [ ] Complete lists
+    - [ ] Dragonflies (MHL.932)
+    - [ ] Butterflies (MHL.1040)
+    - [ ] Large flowers (MHL.1042)
+    - [ ] Diurnal moths (MHL.1043)
+    - [ ] Bumblebees (MHL.1044)
+    - [ ] Amphibia and reptilia (MHL.1045)
+    - [ ] Subarctic plants (MHL.1046)
+    - [ ] Microlichens (MHL.1047)
+    - [ ] Mushroom hunter's list (MHL.1062)
+    - [ ] Old growth forest polypores (MHL.1212)
+    - [ ] Indicator lichens of old-growth forests (MHL.1213)
