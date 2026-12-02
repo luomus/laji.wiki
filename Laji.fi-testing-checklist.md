@@ -114,7 +114,7 @@
     - [ ] Log out, create a document, enter random email and check the document from observation search
   - [ ] Fungi atlas (JX.652)
     - [ ] Create a document
-    - [ ] Import an excel document
+    - [ ] Import an excel document (Note: example files on [SharePoint](https://helsinkifi.sharepoint.com/:f:/s/BDIUnit/IgBFRZ-mawUATJFaZ_44dVYHAb_HOAazP6AAqSYuy572k_U?e=tB4gF2))
   - [ ] NAFI (MHL.6)
     - [ ] Create a document
     - [ ] Open the document in "My submissions" page and press "Create prefilled form", then go to NAFI templates tab and use it
@@ -182,11 +182,11 @@
     - [ ] Indicator lichens of old-growth forests (MHL.1213)
   - [ ] Invasive species control form (MHL.33)
     - [ ] Create a document
-    - [ ] Import an excel document
+    - [ ] Import an excel document (Note: example files on [SharePoint](https://helsinkifi.sharepoint.com/:f:/s/BDIUnit/IgBFRZ-mawUATJFaZ_44dVYHAb_HOAazP6AAqSYuy572k_U?e=tB4gF2))
     - [ ] Test the result service
   - [ ] Flying squirrel monitoring (MHL.45)
     - [ ] Add all 4 types of observation to map and create a document
-    - [ ] Import an excel document
+    - [ ] Import an excel document (Note: example files on [SharePoint](https://helsinkifi.sharepoint.com/:f:/s/BDIUnit/IgBFRZ-mawUATJFaZ_44dVYHAb_HOAazP6AAqSYuy572k_U?e=tB4gF2))
   - [ ] Butterfly census (MHL.59)
     - [ ] Add observations to sections and create a document
     - [ ] Test the result service
@@ -197,7 +197,7 @@
     - [ ] Add observations to sections and create a document
   - [ ] Moth monitoring (MHL.1136)
     - [ ] Create a document
-    - [ ] Import an excel document with named place and check that it gets linked to the named place
+    - [ ] Import an excel document with named place and check that it gets linked to the named place (Note: example files on [SharePoint](https://helsinkifi.sharepoint.com/:f:/s/BDIUnit/IgBFRZ-mawUATJFaZ_44dVYHAb_HOAazP6AAqSYuy572k_U?e=tB4gF2))
   - [ ] Bat monitoring (MHL.1148)
     - [ ] Create a document which includes a .wav file as audio (download [example file](https://image.laji.fi/A-Pohjanlepakko/Pohjanlepakko_12340748_00000_000_02.wav))
 - [ ] Vihko
