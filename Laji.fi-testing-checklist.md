@@ -104,27 +104,23 @@
   - [ ] Check links
 - [ ] Projects (forms)
   - [ ] Trip form (JX.519)
-    - [ ] Create a document
+    - [ ] Create a document with image
     - [ ] Edit the document
   - [ ] Mobile form (/ilmoita)
     - [ ] Log in to laji.fi on a mobile phone browser and create a document
-    - [ ] Edit the document
   - [ ] Open form (MHL.1222)
     - [ ] Log in and create a document
     - [ ] Log out, create a document, enter the same email as your account and see the notification asking to log in
     - [ ] Log out, create a document, enter random email and check the document from observation search
   - [ ] Fungi atlas (JX.652)
     - [ ] Create a document
-    - [ ] Edit a document
     - [ ] Import an excel document
   - [ ] NAFI (MHL.6)
     - [ ] Create a document
-    - [ ] Edit a document
     - [ ] Open the document in "My submissions" page and press "Create prefilled form", then go to NAFI templates tab and use it
     - [ ] Test the result service
   - [ ] Viekas / Invasive species form (MHL.53)
     - [ ] Create a document
-    - [ ] Edit a document
   - [ ] Porpoise form (/pyoriaiset)
     - [ ] Log in and create a document
     - [ ] Log out, create a document, enter the same email as your account and see the notification asking to log in
@@ -184,3 +180,41 @@
     - [ ] Mushroom hunter's list (MHL.1062)
     - [ ] Old growth forest polypores (MHL.1212)
     - [ ] Indicator lichens of old-growth forests (MHL.1213)
+  - [ ] Invasive species control form (MHL.33)
+    - [ ] Create a document
+    - [ ] Import an excel document
+    - [ ] Test the result service
+  - [ ] Flying squirrel monitoring (MHL.45)
+    - [ ] Add all 4 types of observation to map and create a document
+    - [ ] Import an excel document
+  - [ ] Butterfly census (MHL.59)
+    - [ ] Add observations to sections and create a document
+    - [ ] Test the result service
+  - [ ] Bumblebee census (MHL.89)
+    - [ ] Add observations to sections and create a document
+    - [ ] Test the result service
+  - [ ] Pollinator monitoring (MHL.442)
+    - [ ] Add observations to sections and create a document
+  - [ ] Moth monitoring (MHL.1136)
+    - [ ] Create a document
+    - [ ] Import an excel document with named place and check that it gets linked to the named place
+  - [ ] Bat monitoring (MHL.1148)
+    - [ ] Create a document which includes a .wav file as audio (download [example file](https://image.laji.fi/A-Pohjanlepakko/Pohjanlepakko_12340748_00000_000_02.wav))
+- [ ] Vihko
+  - [ ] /generate
+    - [ ] Go to Vihko page, press "Create a template file" and create an excel template
+  - [ ] /template
+    - [ ] Go to Vihko page, press "Create a prefilled form" and create a template document
+  - [ ] /templates
+    - [ ] Go to Vihko page, press "Prefilled forms" and use the previously created template document for creating a document
+  - [ ] /ownSubmissions
+    - [ ] Test sorting and filtering
+    - [ ] Test downloading from "Download submissions"
+  - [ ] Unsaved submissions
+    - [ ] Open trip form, enter data and then close the tab
+    - [ ] Open Vihko page, see the unsaved document in the sidebar and press "Edit"
+    - [ ] Check that the previously entered data is still on the form
+  - [ ] Viewer
+    - [ ] Go to Vihko page and press "View" for one of your documents in sidebar
+    - [ ] Check the viewer modal that should open
+    - [ ] Follow the tun.fi link on the viewer modal and check the view page
