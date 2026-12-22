@@ -247,5 +247,5 @@ Before marking an item tested one should
     - [ ] Download the example file (instructions contain links to example files)
     - [ ] Submit it
   - [ ] Sound identification (/theme/sound-identification)
-    - [ ] Try submitting a bird sound file (e.g. https://image.laji.fi/A-790-21/A-790-21_f6d7eccb-eea1-493a-8d82-9ae78c5050cd_20210708_111000_1.mp3) and get some results (the example file should contain "Muscicapa striata")
+    - [ ] Try submitting a bird sound file ([example file](https://image.laji.fi/A-790-21/A-790-21_f6d7eccb-eea1-493a-8d82-9ae78c5050cd_20210708_111000_1.mp3)) and get some results (the example file should contain "Muscicapa striata")
   - [ ] Publications (/theme/publications)
