@@ -223,3 +223,29 @@ Before marking an item tested one should
     - [ ] Go to Vihko page and press "View" for one of your documents in sidebar
     - [ ] Check the viewer modal that should open
     - [ ] Follow the tun.fi link on the viewer modal and check the view page
+- [ ] Theme pages
+  - [ ] Herpetology (/theme/herpetology)
+    - [ ] Check report & search buttons work
+    - [ ] Check background image + species images are correctly displayed
+  - [ ] Quality (/theme/quality)
+    - [ ] Check filters work
+    - [ ] Clicking a row in the table opens a viewer
+  - [ ] Identify species (/theme/identify)
+    - [ ] Check filter works
+    - [ ] Click an image to open the annotation viewer and submit an annotation
+  - [ ] Data bank (/theme/datasets)
+    - [ ] Check that the dataset list is shown and the links work
+  - [ ] Collection metadata (/theme/dataset-metadata)
+    - [ ] Try browsing the collection tree
+    - [ ] Click a collection and refresh the page. The selected collection should be shown and the tree should be open at the right spot
+  - [ ] Pinkka (/theme/pinkka)
+  - [ ] Insects of Finland (/theme/hyonteisopas)
+  - [ ] Map (/map)
+  - [ ] Genomic resources (/theme/luomusgrc/instructions)
+    - [ ] Check search works
+  - [ ] Protax (/theme/protax)
+    - [ ] Download the example file (instructions contain links to example files)
+    - [ ] Submit it
+  - [ ] Sound identification (/theme/sound-identification)
+    - [ ] Try submitting a bird sound file (e.g. https://image.laji.fi/A-790-21/A-790-21_f6d7eccb-eea1-493a-8d82-9ae78c5050cd_20210708_111000_1.mp3) and get some results (the example file should contain "Muscicapa striata")
+  - [ ] Publications (/theme/publications)
